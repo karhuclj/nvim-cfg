@@ -358,5 +358,3 @@ vim.pack.add({
 		version = vim.version.range("^19.0.0"),
 	},
 })
-
-require("codecompanion").setup()
